@@ -1,0 +1,10 @@
+{
+  "run_id": "exp3-run-007",
+  "timestamp": "2026-05-27T15:30:12Z",
+  "split": "test",
+  "threshold": 0.5,
+  "accuracy": 0.9350,
+  "f1": 0.9289,
+  "precision": 0.9301,
+  "recall": 0.9277
+}

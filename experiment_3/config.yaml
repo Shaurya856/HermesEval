@@ -1,0 +1,8 @@
+model: sgd_classifier
+learning_rate: 0.001
+seed: 7
+batch_size: 64
+threshold: 0.5
+max_iter: 300
+train_split: 0.8
+eval_split: test
